@@ -69,6 +69,7 @@ Every README says what was measured, on which data, and what has not been verifi
 **Machine learning**
 
 - [air-quality-prediction](https://github.com/Maram678/air-quality-prediction): dense network regression with leak-free preprocessing, a chronological split and naive baselines.
+- [eeg-to-text](https://github.com/Maram678/eeg-to-text): team graduation project that decodes sentences from EEG with a CNN and Transformer encoder feeding BART or T5.
 - [EA_gomoku_game](https://github.com/Maram678/EA_gomoku_game): a Gomoku player whose neural networks are co-evolved with a genetic algorithm.
 
 ## Skills
